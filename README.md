@@ -1,5 +1,5 @@
-# <H1 align="center">🛡️ SC-500 | PSEB DEPLOY AI BootCamps<H1>
-### <H3 align="center">Cybersecurity Training • Practical Labs • Security Assessments • Technical Research<H3>
+<H1 align="center">🛡️ SC-500 | PSEB DEPLOY AI BootCamps<H1>
+<H3 align="center">Cybersecurity Training • Practical Labs • Security Assessments • Technical Research<H3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PROGRAM-PSEB%20DEPLOY-1F4B99?style=for-the-badge" alt="PSEB DEPLOY">
