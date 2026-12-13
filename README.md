@@ -94,7 +94,7 @@ The repository is organized by individual training sessions. Each session contai
 
 # 🧪 Completed Practical Work
 
-## 🔹 S06 — Network Scanning & Vulnerability Assessment
+## 🔹 S06: Network Scanning & Vulnerability Assessment
 
 <p>
   <img src="https://img.shields.io/badge/SESSION-S06-0078D4?style=flat-square">
@@ -179,7 +179,7 @@ Focused on network discovery, service enumeration, vulnerability identification,
 
 ---
 
-## 🔹 S07 — Vulnerability Assessment, Exploitation & Reporting
+## 🔹 S07: Vulnerability Assessment, Exploitation & Reporting
 
 <p>
   <img src="https://img.shields.io/badge/SESSION-S07-0078D4?style=flat-square">
@@ -235,7 +235,7 @@ This practical laboratory focused on transitioning from automated vulnerability 
 
 ---
 
-## 🔹 S08 — Client-Side Attacks, Payloads & Post-Exploitation
+## 🔹 S08: Client-Side Attacks, Payloads & Post-Exploitation
 
 <p>
   <img src="https://img.shields.io/badge/SESSION-S08-0078D4?style=flat-square">
@@ -274,7 +274,7 @@ The S08 practical laboratory focused on client-side offensive security, malware 
 
 ---
 
-## 🔹 S09 — Web Application Penetration Testing & Reconnaissance
+## 🔹 S09: Web Application Penetration Testing & Reconnaissance
 
 <p>
   <img src="https://img.shields.io/badge/SESSION-S09-0078D4?style=flat-square">
@@ -312,7 +312,7 @@ The S09 Day 5 practical assessment covered web application penetration testing a
 
 ---
 
-## 🔹 S09 — Day 6: Reconnaissance Workflow & File Upload Exploitation
+## 🔹 S09: Day 6: Reconnaissance Workflow & File Upload Exploitation
 
 <p>
   <img src="https://img.shields.io/badge/SESSION-S09%20DAY%206-0078D4?style=flat-square">
